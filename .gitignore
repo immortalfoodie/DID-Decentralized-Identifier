@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.next/
+artifacts/
+typechain-types/
+.env
+.env.*
+*.env.local
+!.env.example
+!.env.sample
+android/
+ios/
+.expo/
+*.zkey
+*.ptau
+coverage/
+.turbo/

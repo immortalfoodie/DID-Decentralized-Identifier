@@ -1,0 +1,17 @@
+{
+  "name": "did-vault",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*", "contracts"],
+  "scripts": {
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "dev": "turbo run dev --parallel",
+    "lint": "turbo run lint"
+  },
+  "devDependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "turbo": "^1.13.0",
+    "typescript": "^5.4.0"
+  }
+}

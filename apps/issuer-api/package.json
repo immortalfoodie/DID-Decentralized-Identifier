@@ -1,0 +1,49 @@
+{
+  "name": "@did-vault/issuer-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "start": "node dist/index.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "@did-vault/circuits": "1.0.0",
+    "@did-vault/crypto": "1.0.0",
+    "@did-vault/vc-types": "1.0.0",
+    "@helia/unixfs": "^7.1.0",
+    "@pinata/sdk": "^2.1.0",
+    "@veramo/core": "^7.0.0",
+    "@veramo/credential-w3c": "^7.0.0",
+    "@veramo/did-manager": "^7.0.0",
+    "@veramo/did-provider-ethr": "^7.0.0",
+    "@veramo/did-resolver": "^7.0.0",
+    "@veramo/key-manager": "^7.0.0",
+    "@veramo/kms-local": "^7.0.0",
+    "cors": "^2.8.5",
+    "did-jwt": "^8.0.0",
+    "did-jwt-vc": "^4.0.16",
+    "did-resolver": "^4.1.0",
+    "ethr-did-resolver": "^11.1.0",
+    "ethers": "^6.12.1",
+    "express": "^4.19.2",
+    "helia": "^6.0.22",
+    "helmet": "^7.1.0",
+    "multiformats": "^13.1.0",
+    "uuid": "^11.0.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.24",
+    "@types/supertest": "^6.0.2",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "ts-jest": "^29.1.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.0"
+  }
+}

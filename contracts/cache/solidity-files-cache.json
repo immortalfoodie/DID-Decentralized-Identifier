@@ -1,0 +1,152 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\Yash Naik\\OneDrive\\x HIGH MODE\\did-vault\\contracts\\contracts\\AuditTrail.sol": {
+      "lastModificationDate": 1775381042198,
+      "contentHash": "b0a17bbad0ba7c305d1012b4a574343d",
+      "sourceName": "contracts/AuditTrail.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "AuditTrail"
+      ]
+    },
+    "C:\\Users\\Yash Naik\\OneDrive\\x HIGH MODE\\did-vault\\contracts\\contracts\\DIDRegistry.sol": {
+      "lastModificationDate": 1775381042625,
+      "contentHash": "e24ddb8c6293b15d7b10297416b3d14f",
+      "sourceName": "contracts/DIDRegistry.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "DIDRegistry"
+      ]
+    },
+    "C:\\Users\\Yash Naik\\OneDrive\\x HIGH MODE\\did-vault\\contracts\\contracts\\RevocationRegistry.sol": {
+      "lastModificationDate": 1775381042781,
+      "contentHash": "03135c11a8c4569bb393151aea205b56",
+      "sourceName": "contracts/RevocationRegistry.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "RevocationRegistry"
+      ]
+    },
+    "C:\\Users\\Yash Naik\\OneDrive\\x HIGH MODE\\did-vault\\contracts\\contracts\\ZKPVerifier.sol": {
+      "lastModificationDate": 1775381042831,
+      "contentHash": "a76993b1becef10874f2381dff1eefaf",
+      "sourceName": "contracts/ZKPVerifier.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "IAgeCheckVerifier",
+        "IIncomeCheckVerifier",
+        "IStateCheckVerifier",
+        "ZKPVerifier"
+      ]
+    }
+  }
+}
